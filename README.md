@@ -1,5 +1,5 @@
 <p>
-  <a href="https://camilasabino.dev/en">
+  <a href="https://camilasabino.dev">
     <img src="assets/banner.svg" alt="Hi, I’m Camila Sabino, a Software Engineer based in Buenos Aires.”" width="100%" />
   </a>
 </p>
