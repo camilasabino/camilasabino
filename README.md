@@ -6,14 +6,7 @@
 
 ## About me
 
-I'm a Software Engineer with 7+ years of experience building software end to end, with a focus on backend development, distributed systems, and software architecture. I spent more than six years at Nuvemshop working across payments, promotions, and account security, from technical design to production.
-
-## Selected projects
-
-Two independent products I designed, built, and deployed end to end.
-
-- **[SerendiPeak](https://serendipeak.com)** — An interactive mountain atlas with 3D terrain, topographic maps, and curated geographic data, built with Next.js, Django, PostGIS, and CesiumJS.
-- **[Melofuse](https://melofuse.app)** — A music discovery and playlist builder with Spotify integration and AI-assisted creation, built with React, NestJS, and FastAPI.
+I'm a Software Engineer with a focus on backend development, distributed systems, and software architecture. I enjoy solving problems, building software, and seeing ideas come to life.
 
 ## Get in touch
 
